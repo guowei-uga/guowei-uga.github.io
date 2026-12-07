@@ -10,8 +10,8 @@ nav_order: 6
 ## Data Libraries
 
 <ul>
-  <li><a href="/assets/html/repositories/data-library/2d.html">2D data library for chemical, biophysical, and biological information</a></li>
-  <li><a href="/assets/html/repositories/data-library/3d.html">3D data library for chemical, biophysical, and biological information</a></li>
+  <li><a href="https://weilabmsu.github.io/2D-Data-Library/">2D data library for chemical, biophysical, and biological information</a></li>
+  <li><a href="https://weilabmsu.github.io/3D-Data-Library/">3D data library for chemical, biophysical, and biological information</a></li>
 </ul>
 
 ## Software and Repositories
